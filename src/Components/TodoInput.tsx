@@ -1,9 +1,9 @@
 import React, { useContext, useState } from "react";
-import { TodosContext } from "../App";
+import { useTodos } from "../App";
 
 const TodoInput: React.FC = () => {
   const [text, setText] = useState("");
-  const { addTodo } = useContext<{ addTodo: (text: string) => void }>(TodosContext);
+  const { addTodo } = useTodos();
 
   const handleSubmit = (e: React.ChangeEvent<HTMLFormElement>) => {
     e.preventDefault();

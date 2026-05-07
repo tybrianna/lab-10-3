@@ -6,8 +6,6 @@ import React, {
   useState,
 } from "react";
 
-import "./styles.css";
-
 export type Todo = {
   id: number;
   text: string;
@@ -26,7 +24,7 @@ type TodoContextType = {
   clearCompleted: () => void;
 };
 
-const TodoContext = createContext<TodoContextType | undefined>(
+export const TodoContext = createContext<TodoContextType | undefined>(
   undefined
 );
 
